@@ -6,8 +6,8 @@
     "en": "CTC heat pumps (EcoZenith, EcoHeat, EcoPart) over local Modbus: readings, optional control.",
     "fr": "PAC CTC (EcoZenith, EcoHeat, EcoPart) en Modbus local : mesures, pilotage en option."
   },
-  "version": "0.1.2",
-  "docker_image": "ghcr.io/lm1lc3n7/gladys-ctc:0.1.2",
+  "version": "0.1.3",
+  "docker_image": "ghcr.io/lm1lc3n7/gladys-ctc:0.1.3",
   "gladys_version": ">=5.1.0",
   "cover_image": "https://raw.githubusercontent.com/LM1LC3N7/gladys-ctc/main/cover.png",
   "categories": ["climate", "energy"],
