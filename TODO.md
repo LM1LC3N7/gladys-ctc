@@ -165,3 +165,4 @@ up to date at the end of every milestone.
 - **Not checked here**: duplicates in the store and the forum (checked
   when the lot was proposed); `gi install` in the sandbox (no CTC to talk
   to: the status only says it does not answer).
+- 2026-12-08 — Logo: permitted; no logo or trademark clause found on https://ctc.se (press page, privacy policy, cookies); logo = https://ctc.se/images/logo.svg (og:image / header logo of the site); no trademark statement read (only 'CTC AB' as data controller), so 'their respective owner'.

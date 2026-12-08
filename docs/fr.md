@@ -189,3 +189,5 @@ La consigne d'eau chaude (registre 1033 : le manuel ne donne pas d'échelle
 pour le bloc 1000, une erreur pourrait surchauffer l'eau), les circuits 2 à
 4, le rafraîchissement, les limites de la résistance et du compresseur, les
 entrées SmartGrid, les codes d'alarme (65xxx), l'interface web de l'écran.
+
+CTC et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par leur titulaire.

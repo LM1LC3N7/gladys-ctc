@@ -46,3 +46,5 @@ The full text of the Apache License 2.0 is in `LICENSE`.
 
 `test/kit/` is copied from `gladys-testkit` (Apache-2.0, same author as this
 integration); it is not part of the image.
+
+CTC and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

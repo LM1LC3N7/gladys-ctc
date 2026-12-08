@@ -181,3 +181,5 @@ The hot water setpoint (register 1033: the manual gives no scale for the
 1000 block, a wrong guess could overheat the water), the heating circuits 2
 to 4, cooling, the immersion heater and compressor limits, the SmartGrid
 inputs, the alarm codes (65xxx), the display's web interface.
+
+CTC and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.
